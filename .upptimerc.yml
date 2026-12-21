@@ -9,6 +9,8 @@ sites:
     url: https://dl.nixie.online
   - name: No as a Service API
     url: https://naas.api.nixie.online/no
+  - name: cPanel
+    url: https://cpanel.nixie.online
   - name: Microsoft Key Management Server (KMS
     check: tcp-ping
     url: kms.nixie.online
